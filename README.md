@@ -38,10 +38,6 @@ Este repositório reflete o uso prático de conceitos fundamentais e eficientes 
 ---
 ## 🇺🇸 English Version
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
-![Data](https://img.shields.io/badge/Storage-In--Memory%20List-orange.svg)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
-
 Welcome to the **Product Management System**, an interactive command-line interface (CLI) application built in Python. The purpose of this project is to demonstrate a clean and straightforward implementation of the four essential CRUD operations (Create, Read, Update, and Delete) for basic inventory management.
 
 Data is dynamically stored within a list of dictionaries in the RAM memory during runtime, simulating the behavior of a temporary database.
